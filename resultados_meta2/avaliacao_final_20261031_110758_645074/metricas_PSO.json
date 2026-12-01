@@ -1,0 +1,12 @@
+{
+    "configuracao": "PSO",
+    "accuracy": 0.9622812997046126,
+    "precision_macro": 0.9478961746345257,
+    "recall_macro": 0.935839423616291,
+    "f1_macro": 0.9410944203370235,
+    "test_loss": 0.1408611631226883,
+    "tempo_previsao_segundos": 11.390682299999753,
+    "tempo_treino_segundos": 7429.2973647,
+    "numero_parametros": 425304,
+    "epoca_selecionada": 28
+}

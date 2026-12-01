@@ -1,0 +1,38 @@
+[
+    {
+        "configuracao": "referencia",
+        "accuracy": 0.9597818677573279,
+        "precision_macro": 0.9346156813392862,
+        "recall_macro": 0.9322621167434783,
+        "f1_macro": 0.9323969117739143,
+        "test_loss": 0.1390656436230976,
+        "tempo_previsao_segundos": 10.757315800001379,
+        "tempo_treino_segundos": 7713.123401500001,
+        "numero_parametros": 425304,
+        "epoca_selecionada": 25
+    },
+    {
+        "configuracao": "PSO",
+        "accuracy": 0.9622812997046126,
+        "precision_macro": 0.9478961746345257,
+        "recall_macro": 0.935839423616291,
+        "f1_macro": 0.9410944203370235,
+        "test_loss": 0.1408611631226883,
+        "tempo_previsao_segundos": 11.390682299999753,
+        "tempo_treino_segundos": 7429.2973647,
+        "numero_parametros": 425304,
+        "epoca_selecionada": 28
+    },
+    {
+        "configuracao": "FA",
+        "accuracy": 0.9588729834128608,
+        "precision_macro": 0.932817629738874,
+        "recall_macro": 0.9191046075264726,
+        "f1_macro": 0.92520601781923,
+        "test_loss": 0.14802640813228796,
+        "tempo_previsao_segundos": 11.162213099996734,
+        "tempo_treino_segundos": 6991.2916761000015,
+        "numero_parametros": 425304,
+        "epoca_selecionada": 27
+    }
+]

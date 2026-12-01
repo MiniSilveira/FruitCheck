@@ -1,0 +1,74 @@
+{
+    "f1_macro_validacao": 0.6354076115711623,
+    "valor_objetivo": 0.3645923884288377,
+    "tempo_previsao_metricas_segundos": 41.159893599920906,
+    "tempo_treino_e_avaliacao_segundos": 2373.7821743999375,
+    "tipo_experiencia": "treino_piloto",
+    "data": "2026-10-28T19:58:08.877758",
+    "seed": 42,
+    "epocas": 5,
+    "batch_size": 32,
+    "taxa_aprendizagem_inicial": 0.001,
+    "dropout": 0.5,
+    "imagens_treino": 19731,
+    "imagens_validacao": 4345,
+    "class_names": [
+        "Apple__Healthy",
+        "Apple__Rotten",
+        "Banana__Healthy",
+        "Banana__Rotten",
+        "Bellpepper__Healthy",
+        "Bellpepper__Rotten",
+        "Carrot__Healthy",
+        "Carrot__Rotten",
+        "Cucumber__Healthy",
+        "Cucumber__Rotten",
+        "Grape__Healthy",
+        "Grape__Rotten",
+        "Mango__Healthy",
+        "Mango__Rotten",
+        "Orange__Healthy",
+        "Orange__Rotten",
+        "Pomegranate__Healthy",
+        "Pomegranate__Rotten",
+        "Potato__Healthy",
+        "Potato__Rotten",
+        "Strawberry__Healthy",
+        "Strawberry__Rotten",
+        "Tomato__Healthy",
+        "Tomato__Rotten"
+    ],
+    "numero_parametros": 425304,
+    "tensorflow": "2.21.0",
+    "tempo_fit_segundos": 2332.6222808000166,
+    "historico": {
+        "accuracy": [
+            0.43363234400749207,
+            0.6089402437210083,
+            0.6934772729873657,
+            0.7454766631126404,
+            0.7844001650810242
+        ],
+        "loss": [
+            1.877151370048523,
+            1.275185465812683,
+            1.000097632408142,
+            0.8145658373832703,
+            0.6951278448104858
+        ],
+        "val_accuracy": [
+            0.49942463636398315,
+            0.5910241603851318,
+            0.6193325519561768,
+            0.8342922925949097,
+            0.701265811920166
+        ],
+        "val_loss": [
+            1.6595532894134521,
+            1.3474977016448975,
+            1.1995742321014404,
+            0.534920871257782,
+            1.0860012769699097
+        ]
+    }
+}

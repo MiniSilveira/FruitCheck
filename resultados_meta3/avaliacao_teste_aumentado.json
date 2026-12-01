@@ -1,0 +1,42 @@
+{
+  "data": "2026-12-01T17:07:43.527010",
+  "variante": "v1: treino limpo + 2 copias aumentadas (recorte, flips, luz, baixa resolucao, JPEG, ruido)",
+  "escolha": "regra fixada antes de ver resultados, aplicada apenas na validacao",
+  "arquitetura_base": "efficientnetb0",
+  "tamanho_imagem": 224,
+  "pre_processamento": "identidade (EfficientNet inclui a normalizacao no modelo; entrada 0-255)",
+  "hiperparametros": {
+    "unidades": 384,
+    "learning_rate": 0.0008515010971986128,
+    "dropout": 0.4322320163868234,
+    "batch_size": 128
+  },
+  "seed": 42,
+  "amostras_treino": 30960,
+  "epocas_treinadas": 13,
+  "melhor_epoca": 8,
+  "f1_macro_validacao": 0.9611716975623271,
+  "limiar_validacao": {
+    "limiar": 0.8,
+    "aceites_pct": 96.50172612197927,
+    "accuracy_aceites_pct": 98.6644407345576,
+    "certas_rejeitadas_pct": 2.152317880794702,
+    "erros_rejeitados_pct": 52.13675213675214
+  },
+  "metricas_teste": {
+    "imagens_teste": 4401,
+    "accuracy": 0.9775051124744376,
+    "precision_macro": 0.9674823982290857,
+    "recall_macro": 0.9731162879115148,
+    "f1_macro": 0.9699384782712811,
+    "f1_ponderado": 0.977526539131567
+  },
+  "limiar_teste_descritivo": {
+    "limiar": 0.8,
+    "aceites_pct": 96.75073846852989,
+    "accuracy_aceites_pct": 98.89619539689996,
+    "certas_rejeitadas_pct": 2.115295211529521,
+    "erros_rejeitados_pct": 52.52525252525253
+  },
+  "tensorflow": "2.21.0"
+}

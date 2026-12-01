@@ -1,0 +1,36 @@
+{
+    "imagens_teste": 4401,
+    "class_names": [
+        "Apple__Healthy",
+        "Apple__Rotten",
+        "Banana__Healthy",
+        "Banana__Rotten",
+        "Bellpepper__Healthy",
+        "Bellpepper__Rotten",
+        "Carrot__Healthy",
+        "Carrot__Rotten",
+        "Cucumber__Healthy",
+        "Cucumber__Rotten",
+        "Grape__Healthy",
+        "Grape__Rotten",
+        "Mango__Healthy",
+        "Mango__Rotten",
+        "Orange__Healthy",
+        "Orange__Rotten",
+        "Pomegranate__Healthy",
+        "Pomegranate__Rotten",
+        "Potato__Healthy",
+        "Potato__Rotten",
+        "Strawberry__Healthy",
+        "Strawberry__Rotten",
+        "Tomato__Healthy",
+        "Tomato__Rotten"
+    ],
+    "sha256_teste": "7fe502e636b3c9eca24f20a6443a6ae651aa1dcfc4d8d26a0402e7c8eb908008",
+    "modelos": {
+        "referencia": "C:\\Users\\minis\\Documents\\GitHub\\FruitCheck\\resultados_meta2\\treino_final_referencia_20261030_235942_746518\\melhor_modelo.keras",
+        "PSO": "C:\\Users\\minis\\Documents\\GitHub\\FruitCheck\\resultados_meta2\\treino_final_pso_20261031_021616_976660\\melhor_modelo.keras",
+        "FA": "C:\\Users\\minis\\Documents\\GitHub\\FruitCheck\\resultados_meta2\\treino_final_fa_20261031_042438_225726\\melhor_modelo.keras"
+    },
+    "treino_realizado": false
+}

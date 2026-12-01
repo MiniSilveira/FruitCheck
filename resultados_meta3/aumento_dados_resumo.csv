@@ -1,0 +1,7 @@
+,,f1_macro,f1_macro,accuracy,accuracy,aceites_pct,aceites_pct,accuracy_aceites_pct,accuracy_aceites_pct
+,,mean,std,mean,std,mean,std,mean,std
+conjunto,variante,,,,,,,,
+validacao_limpa,aumentado,0.9625,0.0019,0.9734,0.0008,96.5094,0.1135,98.6646,0.0226
+validacao_limpa,base,0.9665,0.0032,0.9755,0.0012,96.7626,0.2461,98.6045,0.0979
+validacao_perturbada,aumentado,0.9176,0.0017,0.9326,0.0014,90.9858,0.6672,97.0671,0.2711
+validacao_perturbada,base,0.832,0.0009,0.8618,0.0042,83.7898,0.4246,93.2427,0.1348

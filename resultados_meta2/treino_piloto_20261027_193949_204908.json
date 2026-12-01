@@ -1,0 +1,54 @@
+{
+    "tipo_experiencia": "treino_piloto",
+    "data": "2026-10-27T19:39:49.204388",
+    "seed": 42,
+    "epocas": 1,
+    "batch_size": 32,
+    "taxa_aprendizagem_inicial": 0.001,
+    "dropout": 0.5,
+    "imagens_treino": 19731,
+    "imagens_validacao": 4345,
+    "class_names": [
+        "Apple__Healthy",
+        "Apple__Rotten",
+        "Banana__Healthy",
+        "Banana__Rotten",
+        "Bellpepper__Healthy",
+        "Bellpepper__Rotten",
+        "Carrot__Healthy",
+        "Carrot__Rotten",
+        "Cucumber__Healthy",
+        "Cucumber__Rotten",
+        "Grape__Healthy",
+        "Grape__Rotten",
+        "Mango__Healthy",
+        "Mango__Rotten",
+        "Orange__Healthy",
+        "Orange__Rotten",
+        "Pomegranate__Healthy",
+        "Pomegranate__Rotten",
+        "Potato__Healthy",
+        "Potato__Rotten",
+        "Strawberry__Healthy",
+        "Strawberry__Rotten",
+        "Tomato__Healthy",
+        "Tomato__Rotten"
+    ],
+    "numero_parametros": 425304,
+    "tensorflow": "2.21.0",
+    "tempo_fit_segundos": 321.83874819998164,
+    "historico": {
+        "accuracy": [
+            0.43363234400749207
+        ],
+        "loss": [
+            1.877151370048523
+        ],
+        "val_accuracy": [
+            0.49942463636398315
+        ],
+        "val_loss": [
+            1.6595532894134521
+        ]
+    }
+}

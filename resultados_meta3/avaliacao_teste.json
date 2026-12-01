@@ -1,0 +1,25 @@
+{
+  "data": "2026-11-27T18:57:05.331964",
+  "arquitetura_base": "efficientnetb0",
+  "tamanho_imagem": 224,
+  "pre_processamento": "identidade (EfficientNet inclui a normalização no modelo; entrada 0-255)",
+  "hiperparametros": {
+    "unidades": 384,
+    "learning_rate": 0.0008515010971986128,
+    "dropout": 0.4322320163868234,
+    "batch_size": 128
+  },
+  "seed": 42,
+  "epocas_treinadas": 23,
+  "melhor_epoca": 18,
+  "f1_macro_validacao": 0.9651652418762371,
+  "metricas_teste": {
+    "imagens_teste": 4401,
+    "accuracy": 0.9790956600772551,
+    "precision_macro": 0.9663586501208684,
+    "recall_macro": 0.9731019210525357,
+    "f1_macro": 0.9693168581871946,
+    "f1_ponderado": 0.9791754692325798
+  },
+  "tensorflow": "2.21.0"
+}

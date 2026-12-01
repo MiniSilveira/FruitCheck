@@ -1,0 +1,66 @@
+{
+    "configuracao": "FA",
+    "estado": "concluido",
+    "data_inicio": "2026-10-31T04:24:38.225726",
+    "seed": 42,
+    "max_epocas": 30,
+    "batch_size": 32,
+    "taxa_aprendizagem": 0.0002700695142097069,
+    "dropout": 0.20919029494610156,
+    "imagens_treino": 19731,
+    "imagens_validacao": 4345,
+    "class_names": [
+        "Apple__Healthy",
+        "Apple__Rotten",
+        "Banana__Healthy",
+        "Banana__Rotten",
+        "Bellpepper__Healthy",
+        "Bellpepper__Rotten",
+        "Carrot__Healthy",
+        "Carrot__Rotten",
+        "Cucumber__Healthy",
+        "Cucumber__Rotten",
+        "Grape__Healthy",
+        "Grape__Rotten",
+        "Mango__Healthy",
+        "Mango__Rotten",
+        "Orange__Healthy",
+        "Orange__Rotten",
+        "Pomegranate__Healthy",
+        "Pomegranate__Rotten",
+        "Potato__Healthy",
+        "Potato__Rotten",
+        "Strawberry__Healthy",
+        "Strawberry__Rotten",
+        "Tomato__Healthy",
+        "Tomato__Rotten"
+    ],
+    "numero_parametros": 425304,
+    "tensorflow": "2.21.0",
+    "teste_utilizado": false,
+    "selecao_modelo": "menor_val_loss",
+    "callbacks": {
+        "early_stopping": {
+            "monitor": "val_loss",
+            "patience": 5,
+            "restore_best_weights": true
+        },
+        "reduce_lr_on_plateau": {
+            "monitor": "val_loss",
+            "factor": 0.5,
+            "patience": 3,
+            "min_lr": 1e-06
+        }
+    },
+    "sha256_divisoes": {
+        "train.csv": "190cbbb69e52caf85206f84329742fd961b08272cc5a27e6b3cd4588c8d6a130",
+        "val.csv": "56f226e8c0b6f08042836511912175190cca845a9abced63176515e9b2d83027"
+    },
+    "epocas_realizadas": 30,
+    "melhor_epoca_val_loss": 27,
+    "menor_val_loss": 0.14316144585609436,
+    "melhor_val_accuracy_no_historico": 0.962715744972229,
+    "modelo_selecionado": "melhor_modelo.keras",
+    "tempo_treino_segundos": 6991.2916761000015,
+    "data_fim": "2026-10-31T06:21:09.506159"
+}

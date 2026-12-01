@@ -1,0 +1,22 @@
+# Dados pesados (mantém só as divisões treino/validação/teste)
+data/*
+!data/splits_meta2/
+!data/splits_meta3/
+
+# Modelos: só a pasta modelo/ é usada pela aplicação
+*.keras
+!modelo/*.keras
+modelo_base/
+
+# Ficheiros numéricos intermédios
+*.npy
+
+# Python e editor
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.spyproject/
+
+# Sistema
+Thumbs.db
+.DS_Store

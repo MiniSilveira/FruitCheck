@@ -1,0 +1,12 @@
+{
+    "pesquisas": {
+        "PSO": "C:\\Users\\minis\\Documents\\GitHub\\FruitCheck\\resultados_meta2\\pesquisa_pso_20261028_233407_256480\\pesquisa.json",
+        "FA": "C:\\Users\\minis\\Documents\\GitHub\\FruitCheck\\resultados_meta2\\pesquisa_fa_20261029_180842_893379\\pesquisa.json"
+    },
+    "treinos": {
+        "referencia": "C:\\Users\\minis\\Documents\\GitHub\\FruitCheck\\resultados_meta2\\treino_final_referencia_20261030_235942_746518\\registo.json",
+        "PSO": "C:\\Users\\minis\\Documents\\GitHub\\FruitCheck\\resultados_meta2\\treino_final_pso_20261031_021616_976660\\registo.json",
+        "FA": "C:\\Users\\minis\\Documents\\GitHub\\FruitCheck\\resultados_meta2\\treino_final_fa_20261031_042438_225726\\registo.json"
+    },
+    "avaliacao": "C:\\Users\\minis\\Documents\\GitHub\\FruitCheck\\resultados_meta2\\avaliacao_final_20261031_110758_645074\\comparacao_final.json"
+}

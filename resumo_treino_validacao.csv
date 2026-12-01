@@ -1,0 +1,8 @@
+Métrica,Modelo A,Modelo B
+Épocas realizadas,20.0,30.0
+Melhor accuracy de validação,90.14084339141846,96.15023732185364
+Época da melhor accuracy de validação,20.0,29.0
+Menor loss de validação,0.41189688444137573,0.13592727482318878
+Época da menor loss de validação,15.0,30.0
+Accuracy final de treino,95.33226490020752,97.25958704948425
+Loss final de treino,0.12396266311407089,0.08580131083726883

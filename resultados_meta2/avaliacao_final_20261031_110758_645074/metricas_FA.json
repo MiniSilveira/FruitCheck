@@ -1,0 +1,12 @@
+{
+    "configuracao": "FA",
+    "accuracy": 0.9588729834128608,
+    "precision_macro": 0.932817629738874,
+    "recall_macro": 0.9191046075264726,
+    "f1_macro": 0.92520601781923,
+    "test_loss": 0.14802640813228796,
+    "tempo_previsao_segundos": 11.162213099996734,
+    "tempo_treino_segundos": 6991.2916761000015,
+    "numero_parametros": 425304,
+    "epoca_selecionada": 27
+}

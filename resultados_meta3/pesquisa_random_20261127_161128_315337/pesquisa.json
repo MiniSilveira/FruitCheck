@@ -1,0 +1,821 @@
+{
+    "algoritmo": "RANDOM",
+    "estado": "concluida_por_orcamento",
+    "data_inicio": "2026-11-27T16:11:28.315337",
+    "arquitetura_base": "efficientnetb0",
+    "seed_pesquisa": 42,
+    "seed_treino": 42,
+    "populacao": 4,
+    "max_iteracoes": 100,
+    "limite_avaliacoes": 36,
+    "epocas_maximas": 30,
+    "paciencia": 5,
+    "espaco_pesquisa": {
+        "unidades": [
+            64,
+            512,
+            32
+        ],
+        "learning_rate": [
+            0.0001,
+            0.01,
+            "logaritmica"
+        ],
+        "dropout": [
+            0.1,
+            0.6
+        ],
+        "batch_size": [
+            32,
+            64,
+            128
+        ]
+    },
+    "metrica": "1 - f1_macro_validacao",
+    "imagens_treino": 10320,
+    "imagens_validacao": 4345,
+    "tensorflow": "2.21.0",
+    "chamadas_tentadas": 36,
+    "avaliacoes_novas": 36,
+    "resultados_reutilizados": 0,
+    "melhor_avaliacao": {
+        "unidades": 352,
+        "learning_rate": 0.0008753715188811553,
+        "dropout": 0.3826180532405944,
+        "batch_size": 128,
+        "f1_macro_validacao": 0.9670227150372327,
+        "accuracy_validacao": 0.9751438434982739,
+        "valor_objetivo": 0.032977284962767306,
+        "epocas_treinadas": 23,
+        "melhor_epoca": 18,
+        "tempo_fit_segundos": 31.86928120010998,
+        "tempo_avaliacao_segundos": 32.375294400029816,
+        "parametros_topo": 459384,
+        "avaliacao": 16,
+        "posicao_proposta": [
+            0.6684029617904717,
+            0.4710962061431325,
+            0.5652361064811888,
+            0.7649988574160256
+        ]
+    },
+    "avaliacoes": [
+        {
+            "unidades": 416,
+            "learning_rate": 0.000754669641079693,
+            "dropout": 0.5292989599556912,
+            "batch_size": 128,
+            "f1_macro_validacao": 0.9631151887220873,
+            "accuracy_validacao": 0.9733026467203683,
+            "valor_objetivo": 0.036884811277912655,
+            "epocas_treinadas": 24,
+            "melhor_epoca": 19,
+            "tempo_fit_segundos": 19.71857250004541,
+            "tempo_avaliacao_segundos": 20.090418400010094,
+            "parametros_topo": 542904,
+            "avaliacao": 1,
+            "posicao_proposta": [
+                0.7739560485559633,
+                0.4388784397520523,
+                0.8585979199113825,
+                0.6973680290593639
+            ]
+        },
+        {
+            "unidades": 96,
+            "learning_rate": 0.008938089586343595,
+            "dropout": 0.48056985099517646,
+            "batch_size": 128,
+            "f1_macro_validacao": 0.945164695306457,
+            "accuracy_validacao": 0.9558112773302647,
+            "valor_objetivo": 0.05483530469354303,
+            "epocas_treinadas": 11,
+            "melhor_epoca": 6,
+            "tempo_fit_segundos": 6.882490499992855,
+            "tempo_avaliacao_segundos": 7.101234700065106,
+            "parametros_topo": 125304,
+            "avaliacao": 2,
+            "posicao_proposta": [
+                0.09417734788764953,
+                0.9756223516367559,
+                0.761139701990353,
+                0.7860643052769538
+            ]
+        },
+        {
+            "unidades": 128,
+            "learning_rate": 0.0007957412573105527,
+            "dropout": 0.2853990121162906,
+            "batch_size": 128,
+            "f1_macro_validacao": 0.963259928914504,
+            "accuracy_validacao": 0.9723820483314154,
+            "valor_objetivo": 0.03674007108549604,
+            "epocas_treinadas": 26,
+            "melhor_epoca": 21,
+            "tempo_fit_segundos": 15.02854309999384,
+            "tempo_avaliacao_segundos": 15.208173199906014,
+            "parametros_topo": 167064,
+            "avaliacao": 3,
+            "posicao_proposta": [
+                0.12811363267554587,
+                0.45038593789556713,
+                0.37079802423258124,
+                0.9267649888486018
+            ]
+        },
+        {
+            "unidades": 352,
+            "learning_rate": 0.0044210276038027995,
+            "dropout": 0.3217070994136656,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.9374038832064614,
+            "accuracy_validacao": 0.9466052934407365,
+            "valor_objetivo": 0.0625961167935386,
+            "epocas_treinadas": 7,
+            "melhor_epoca": 2,
+            "tempo_fit_segundos": 14.927875600056723,
+            "tempo_avaliacao_segundos": 15.145775399985723,
+            "parametros_topo": 459384,
+            "avaliacao": 4,
+            "posicao_proposta": [
+                0.6438651200806645,
+                0.82276161327083,
+                0.44341419882733113,
+                0.2272387217847769
+            ]
+        },
+        {
+            "unidades": 320,
+            "learning_rate": 0.0001341635410168892,
+            "dropout": 0.5138155859962911,
+            "batch_size": 64,
+            "f1_macro_validacao": 0.9607503618175007,
+            "accuracy_validacao": 0.9705408515535098,
+            "valor_objetivo": 0.03924963818249927,
+            "epocas_treinadas": 30,
+            "melhor_epoca": 29,
+            "tempo_fit_segundos": 31.645452399970964,
+            "tempo_avaliacao_segundos": 31.86171149997972,
+            "parametros_topo": 417624,
+            "avaliacao": 5,
+            "posicao_proposta": [
+                0.5545847870158348,
+                0.06381725610417532,
+                0.8276311719925821,
+                0.6316643991220648
+            ]
+        },
+        {
+            "unidades": 416,
+            "learning_rate": 0.0005117430300313629,
+            "dropout": 0.5853490121974516,
+            "batch_size": 128,
+            "f1_macro_validacao": 0.9647664457859411,
+            "accuracy_validacao": 0.9739930955120829,
+            "valor_objetivo": 0.03523355421405894,
+            "epocas_treinadas": 30,
+            "melhor_epoca": 28,
+            "tempo_fit_segundos": 22.576454699970782,
+            "tempo_avaliacao_segundos": 22.771988400025293,
+            "parametros_topo": 542904,
+            "avaliacao": 6,
+            "posicao_proposta": [
+                0.7580877400853738,
+                0.35452596812986836,
+                0.9706980243949033,
+                0.8931211213221977
+            ]
+        },
+        {
+            "unidades": 416,
+            "learning_rate": 0.000245062813772018,
+            "dropout": 0.33336050186351707,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.961486227212748,
+            "accuracy_validacao": 0.9716915995397009,
+            "valor_objetivo": 0.03851377278725199,
+            "epocas_treinadas": 23,
+            "melhor_epoca": 18,
+            "tempo_fit_segundos": 45.15350159991067,
+            "tempo_avaliacao_segundos": 45.389704899978824,
+            "parametros_topo": 542904,
+            "avaliacao": 7,
+            "posicao_proposta": [
+                0.7783834970737619,
+                0.19463870785196757,
+                0.4667210037270342,
+                0.04380376578722878
+            ]
+        },
+        {
+            "unidades": 128,
+            "learning_rate": 0.002323260488552255,
+            "dropout": 0.4723810779539086,
+            "batch_size": 128,
+            "f1_macro_validacao": 0.9595402371448959,
+            "accuracy_validacao": 0.9714614499424626,
+            "valor_objetivo": 0.04045976285510411,
+            "epocas_treinadas": 17,
+            "melhor_epoca": 12,
+            "tempo_fit_segundos": 8.397293300018646,
+            "tempo_avaliacao_segundos": 8.604072900023311,
+            "parametros_topo": 167064,
+            "avaliacao": 8,
+            "posicao_proposta": [
+                0.15428949206754783,
+                0.6830489532424546,
+                0.7447621559078171,
+                0.96750973243421
+            ]
+        },
+        {
+            "unidades": 224,
+            "learning_rate": 0.0005507054976993253,
+            "dropout": 0.334777905637904,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.9659143552482674,
+            "accuracy_validacao": 0.97307249712313,
+            "valor_objetivo": 0.03408564475173259,
+            "epocas_treinadas": 20,
+            "melhor_epoca": 15,
+            "tempo_fit_segundos": 41.72429780010134,
+            "tempo_avaliacao_segundos": 42.19888479996007,
+            "parametros_topo": 292344,
+            "avaliacao": 9,
+            "posicao_proposta": [
+                0.32582535813815194,
+                0.3704597060348689,
+                0.4695558112758079,
+                0.1894713590842857
+            ]
+        },
+        {
+            "unidades": 128,
+            "learning_rate": 0.0008941489120323654,
+            "dropout": 0.21345467452544206,
+            "batch_size": 128,
+            "f1_macro_validacao": 0.9620505264025171,
+            "accuracy_validacao": 0.9726121979286536,
+            "valor_objetivo": 0.03794947359748291,
+            "epocas_treinadas": 26,
+            "melhor_epoca": 21,
+            "tempo_fit_segundos": 27.67117149999831,
+            "tempo_avaliacao_segundos": 28.212877199985087,
+            "parametros_topo": 167064,
+            "avaliacao": 10,
+            "posicao_proposta": [
+                0.12992150533547164,
+                0.47570492622593374,
+                0.2269093490508841,
+                0.6698139946825103
+            ]
+        },
+        {
+            "unidades": 256,
+            "learning_rate": 0.0046276061771155265,
+            "dropout": 0.4501325510011246,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.9397387571212169,
+            "accuracy_validacao": 0.9521288837744534,
+            "valor_objetivo": 0.060261242878783094,
+            "epocas_treinadas": 8,
+            "melhor_epoca": 3,
+            "tempo_fit_segundos": 31.616289200028405,
+            "tempo_avaliacao_segundos": 32.1107870999258,
+            "parametros_topo": 334104,
+            "avaliacao": 11,
+            "posicao_proposta": [
+                0.43715191887233074,
+                0.8326781960578374,
+                0.7002651020022491,
+                0.31236664138204107
+            ]
+        },
+        {
+            "unidades": 448,
+            "learning_rate": 0.004069384391668902,
+            "dropout": 0.29373918951508726,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.934760758208041,
+            "accuracy_validacao": 0.950517836593786,
+            "valor_objetivo": 0.06523924179195895,
+            "epocas_treinadas": 8,
+            "melhor_epoca": 3,
+            "tempo_fit_segundos": 24.16191229992546,
+            "tempo_avaliacao_segundos": 24.630771200056188,
+            "parametros_topo": 584664,
+            "avaliacao": 12,
+            "posicao_proposta": [
+                0.8322598013952011,
+                0.8047643574968019,
+                0.38747837903017446,
+                0.2883281039302441
+            ]
+        },
+        {
+            "unidades": 384,
+            "learning_rate": 0.0001903290006223861,
+            "dropout": 0.19995410123755417,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.9617132410524211,
+            "accuracy_validacao": 0.9726121979286536,
+            "valor_objetivo": 0.038286758947578936,
+            "epocas_treinadas": 23,
+            "melhor_epoca": 18,
+            "tempo_fit_segundos": 83.01998280000407,
+            "tempo_avaliacao_segundos": 83.60542510007508,
+            "parametros_topo": 501144,
+            "avaliacao": 13,
+            "posicao_proposta": [
+                0.6824955039749755,
+                0.1397524836093098,
+                0.19990820247510832,
+                0.007362269751005512
+            ]
+        },
+        {
+            "unidades": 416,
+            "learning_rate": 0.0021364941755036074,
+            "dropout": 0.4525826893131676,
+            "batch_size": 128,
+            "f1_macro_validacao": 0.9614574001246995,
+            "accuracy_validacao": 0.9698504027617951,
+            "valor_objetivo": 0.03854259987530051,
+            "epocas_treinadas": 14,
+            "melhor_epoca": 9,
+            "tempo_fit_segundos": 19.31685559998732,
+            "tempo_avaliacao_segundos": 19.909940700046718,
+            "parametros_topo": 542904,
+            "avaliacao": 14,
+            "posicao_proposta": [
+                0.7869243775021384,
+                0.6648508565920321,
+                0.7051653786263351,
+                0.7807290310219679
+            ]
+        },
+        {
+            "unidades": 256,
+            "learning_rate": 0.001372405316892762,
+            "dropout": 0.16989849906382873,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.9522785698847502,
+            "accuracy_validacao": 0.9634062140391254,
+            "valor_objetivo": 0.04772143011524976,
+            "epocas_treinadas": 9,
+            "melhor_epoca": 4,
+            "tempo_fit_segundos": 32.08929439994972,
+            "tempo_avaliacao_segundos": 32.65190219995566,
+            "parametros_topo": 334104,
+            "avaliacao": 15,
+            "posicao_proposta": [
+                0.45891577553833995,
+                0.5687411959528937,
+                0.13979699812765745,
+                0.11453007353597344
+            ]
+        },
+        {
+            "unidades": 352,
+            "learning_rate": 0.0008753715188811553,
+            "dropout": 0.3826180532405944,
+            "batch_size": 128,
+            "f1_macro_validacao": 0.9670227150372327,
+            "accuracy_validacao": 0.9751438434982739,
+            "valor_objetivo": 0.032977284962767306,
+            "epocas_treinadas": 23,
+            "melhor_epoca": 18,
+            "tempo_fit_segundos": 31.86928120010998,
+            "tempo_avaliacao_segundos": 32.375294400029816,
+            "parametros_topo": 459384,
+            "avaliacao": 16,
+            "posicao_proposta": [
+                0.6684029617904717,
+                0.4710962061431325,
+                0.5652361064811888,
+                0.7649988574160256
+            ]
+        },
+        {
+            "unidades": 352,
+            "learning_rate": 0.001279849200002847,
+            "dropout": 0.3796035803727068,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.9539856276554453,
+            "accuracy_validacao": 0.9638665132336018,
+            "valor_objetivo": 0.046014372344554744,
+            "epocas_treinadas": 10,
+            "melhor_epoca": 5,
+            "tempo_fit_segundos": 27.997995299985632,
+            "tempo_avaliacao_segundos": 28.220530100050382,
+            "parametros_topo": 459384,
+            "avaliacao": 17,
+            "posicao_proposta": [
+                0.6347183200005908,
+                0.5535794006579958,
+                0.5592071607454135,
+                0.3039500980626122
+            ]
+        },
+        {
+            "unidades": 64,
+            "learning_rate": 0.0007471964132012038,
+            "dropout": 0.2072923364097646,
+            "batch_size": 64,
+            "f1_macro_validacao": 0.9613726218577462,
+            "accuracy_validacao": 0.9703107019562716,
+            "valor_objetivo": 0.03862737814225381,
+            "epocas_treinadas": 21,
+            "melhor_epoca": 16,
+            "tempo_fit_segundos": 10.655953499954194,
+            "tempo_avaliacao_segundos": 10.84885910002049,
+            "parametros_topo": 83544,
+            "avaliacao": 18,
+            "posicao_proposta": [
+                0.030817834567939406,
+                0.43671738923236236,
+                0.2145846728195292,
+                0.40852864372463615
+            ]
+        },
+        {
+            "unidades": 448,
+            "learning_rate": 0.0002936831108018941,
+            "dropout": 0.12915137084453301,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.9585325532005325,
+            "accuracy_validacao": 0.970771001150748,
+            "valor_objetivo": 0.041467446799467456,
+            "epocas_treinadas": 17,
+            "melhor_epoca": 12,
+            "tempo_fit_segundos": 37.310129999998026,
+            "tempo_avaliacao_segundos": 37.51256099995226,
+            "parametros_topo": 584664,
+            "avaliacao": 19,
+            "posicao_proposta": [
+                0.8534030732681661,
+                0.23393948586534075,
+                0.05830274168906602,
+                0.28138389202199654
+            ]
+        },
+        {
+            "unidades": 192,
+            "learning_rate": 0.0021078176143715975,
+            "dropout": 0.3785160761706392,
+            "batch_size": 128,
+            "f1_macro_validacao": 0.9656031611308009,
+            "accuracy_validacao": 0.9744533947065592,
+            "valor_objetivo": 0.03439683886919909,
+            "epocas_treinadas": 15,
+            "melhor_epoca": 10,
+            "tempo_fit_segundos": 9.607160600018688,
+            "tempo_avaliacao_segundos": 9.794942400068976,
+            "parametros_topo": 250584,
+            "avaliacao": 20,
+            "posicao_proposta": [
+                0.2935937577666836,
+                0.6619165147268951,
+                0.5570321523412783,
+                0.7838982091064135
+            ]
+        },
+        {
+            "unidades": 352,
+            "learning_rate": 0.0006497910464896939,
+            "dropout": 0.5070101923330174,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.9629934031295169,
+            "accuracy_validacao": 0.9710011507479862,
+            "valor_objetivo": 0.03700659687048313,
+            "epocas_treinadas": 16,
+            "melhor_epoca": 11,
+            "tempo_fit_segundos": 31.278637400013395,
+            "tempo_avaliacao_segundos": 31.608118800097145,
+            "parametros_topo": 459384,
+            "avaliacao": 21,
+            "posicao_proposta": [
+                0.6643135403273875,
+                0.4063868614400705,
+                0.8140203846660347,
+                0.1669729199077039
+            ]
+        },
+        {
+            "unidades": 64,
+            "learning_rate": 0.0001513894884722657,
+            "dropout": 0.4611796752982251,
+            "batch_size": 64,
+            "f1_macro_validacao": 0.9500806373236342,
+            "accuracy_validacao": 0.9581127733026468,
+            "valor_objetivo": 0.049919362676365764,
+            "epocas_treinadas": 30,
+            "melhor_epoca": 30,
+            "tempo_fit_segundos": 28.24485989997629,
+            "tempo_avaliacao_segundos": 28.75471250002738,
+            "parametros_topo": 83544,
+            "avaliacao": 22,
+            "posicao_proposta": [
+                0.022712073133860478,
+                0.09004786077564175,
+                0.7223593505964503,
+                0.4618772302513874
+            ]
+        },
+        {
+            "unidades": 128,
+            "learning_rate": 0.0010048229603696426,
+            "dropout": 0.17615605135658421,
+            "batch_size": 128,
+            "f1_macro_validacao": 0.9621711485986587,
+            "accuracy_validacao": 0.9721518987341772,
+            "valor_objetivo": 0.03782885140134129,
+            "epocas_treinadas": 21,
+            "melhor_epoca": 16,
+            "tempo_fit_segundos": 17.635637299972586,
+            "tempo_avaliacao_segundos": 17.898637700011022,
+            "parametros_topo": 167064,
+            "avaliacao": 23,
+            "posicao_proposta": [
+                0.1612717790336018,
+                0.5010447751033635,
+                0.15231210271316842,
+                0.696320375077736
+            ]
+        },
+        {
+            "unidades": 256,
+            "learning_rate": 0.0005781525589329859,
+            "dropout": 0.2507560445739383,
+            "batch_size": 64,
+            "f1_macro_validacao": 0.9584605463602887,
+            "accuracy_validacao": 0.9696202531645569,
+            "valor_objetivo": 0.04153945363971134,
+            "epocas_treinadas": 16,
+            "melhor_epoca": 11,
+            "tempo_fit_segundos": 18.072493299958296,
+            "tempo_avaliacao_segundos": 18.339550200034864,
+            "parametros_topo": 334104,
+            "avaliacao": 24,
+            "posicao_proposta": [
+                0.4461562755740307,
+                0.3810212260964825,
+                0.3015120891478765,
+                0.6302825931188885
+            ]
+        },
+        {
+            "unidades": 224,
+            "learning_rate": 0.0001497269019801847,
+            "dropout": 0.15900295106025766,
+            "batch_size": 128,
+            "f1_macro_validacao": 0.9612071681677311,
+            "accuracy_validacao": 0.9682393555811277,
+            "valor_objetivo": 0.03879283183226889,
+            "epocas_treinadas": 30,
+            "melhor_epoca": 29,
+            "tempo_fit_segundos": 21.662592399981804,
+            "tempo_avaliacao_segundos": 21.87358030001633,
+            "parametros_topo": 292344,
+            "avaliacao": 25,
+            "posicao_proposta": [
+                0.3618126105533904,
+                0.087649919316101,
+                0.11800590212051532,
+                0.9618976645495145
+            ]
+        },
+        {
+            "unidades": 480,
+            "learning_rate": 0.002508500937206449,
+            "dropout": 0.2329349807297598,
+            "batch_size": 128,
+            "f1_macro_validacao": 0.9584160630340784,
+            "accuracy_validacao": 0.9675489067894131,
+            "valor_objetivo": 0.04158393696592155,
+            "epocas_treinadas": 12,
+            "melhor_epoca": 7,
+            "tempo_fit_segundos": 10.211360699962825,
+            "tempo_avaliacao_segundos": 10.410048200050369,
+            "parametros_topo": 626424,
+            "avaliacao": 26,
+            "posicao_proposta": [
+                0.908580690707607,
+                0.6997071338107496,
+                0.2658699614595196,
+                0.9691763773477239
+            ]
+        },
+        {
+            "unidades": 416,
+            "learning_rate": 0.0027150659192692207,
+            "dropout": 0.3246807510718943,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.9540171706524839,
+            "accuracy_validacao": 0.9634062140391254,
+            "valor_objetivo": 0.045982829347516074,
+            "epocas_treinadas": 8,
+            "melhor_epoca": 3,
+            "tempo_fit_segundos": 17.974665999994613,
+            "tempo_avaliacao_segundos": 18.191574199940078,
+            "parametros_topo": 542904,
+            "avaliacao": 27,
+            "posicao_proposta": [
+                0.7787509039657946,
+                0.7168901891589956,
+                0.44936150214378867,
+                0.272241561845159
+            ]
+        },
+        {
+            "unidades": 96,
+            "learning_rate": 0.006385645325524638,
+            "dropout": 0.3278881449168055,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.9208404195896455,
+            "accuracy_validacao": 0.9350978135788263,
+            "valor_objetivo": 0.07915958041035454,
+            "epocas_treinadas": 6,
+            "melhor_epoca": 1,
+            "tempo_fit_segundos": 7.7361448999727145,
+            "tempo_avaliacao_segundos": 7.96462869993411,
+            "parametros_topo": 125304,
+            "avaliacao": 28,
+            "posicao_proposta": [
+                0.0963909621534993,
+                0.9026023965438417,
+                0.45577628983361107,
+                0.20236336479523032
+            ]
+        },
+        {
+            "unidades": 192,
+            "learning_rate": 0.0014402541585949323,
+            "dropout": 0.18838639146961586,
+            "batch_size": 128,
+            "f1_macro_validacao": 0.9595337419710576,
+            "accuracy_validacao": 0.9689298043728424,
+            "valor_objetivo": 0.04046625802894244,
+            "epocas_treinadas": 12,
+            "melhor_epoca": 7,
+            "tempo_fit_segundos": 7.887429800000973,
+            "tempo_avaliacao_segundos": 8.124122999957763,
+            "parametros_topo": 250584,
+            "avaliacao": 29,
+            "posicao_proposta": [
+                0.3059566241506525,
+                0.579219568941896,
+                0.1767727829392317,
+                0.8566142840923755
+            ]
+        },
+        {
+            "unidades": 416,
+            "learning_rate": 0.002747425418417028,
+            "dropout": 0.31604651988755184,
+            "batch_size": 64,
+            "f1_macro_validacao": 0.9571890959899964,
+            "accuracy_validacao": 0.9663981588032221,
+            "valor_objetivo": 0.04281090401000365,
+            "epocas_treinadas": 9,
+            "melhor_epoca": 4,
+            "tempo_fit_segundos": 12.31888360006269,
+            "tempo_avaliacao_segundos": 12.584119600011036,
+            "parametros_topo": 542904,
+            "avaliacao": 30,
+            "posicao_proposta": [
+                0.7585195298352101,
+                0.7194629559509368,
+                0.4320930397751037,
+                0.6273088407024432
+            ]
+        },
+        {
+            "unidades": 320,
+            "learning_rate": 0.0019938533076381344,
+            "dropout": 0.14222216056994455,
+            "batch_size": 64,
+            "f1_macro_validacao": 0.9577048764908164,
+            "accuracy_validacao": 0.965247410817031,
+            "valor_objetivo": 0.04229512350918363,
+            "epocas_treinadas": 8,
+            "melhor_epoca": 3,
+            "tempo_fit_segundos": 9.695249499985948,
+            "tempo_avaliacao_segundos": 9.99085110006854,
+            "parametros_topo": 417624,
+            "avaliacao": 31,
+            "posicao_proposta": [
+                0.5840979689127356,
+                0.64984660155482,
+                0.08444432113988909,
+                0.41580740217060963
+            ]
+        },
+        {
+            "unidades": 96,
+            "learning_rate": 0.0009727060979234539,
+            "dropout": 0.26493060616639263,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.9585817230351817,
+            "accuracy_validacao": 0.9677790563866513,
+            "valor_objetivo": 0.04141827696481826,
+            "epocas_treinadas": 12,
+            "melhor_epoca": 7,
+            "tempo_fit_segundos": 15.213229999993928,
+            "tempo_avaliacao_segundos": 15.484906499972567,
+            "parametros_topo": 125304,
+            "avaliacao": 32,
+            "posicao_proposta": [
+                0.04161417386189248,
+                0.49399081924451893,
+                0.3298612123327853,
+                0.1445241888660469
+            ]
+        },
+        {
+            "unidades": 96,
+            "learning_rate": 0.0014972321507813289,
+            "dropout": 0.18529648426844306,
+            "batch_size": 128,
+            "f1_macro_validacao": 0.9595394461599294,
+            "accuracy_validacao": 0.9693901035673188,
+            "valor_objetivo": 0.040460553840070634,
+            "epocas_treinadas": 20,
+            "melhor_epoca": 15,
+            "tempo_fit_segundos": 10.85226319998037,
+            "tempo_avaliacao_segundos": 11.05723230005242,
+            "parametros_topo": 125304,
+            "avaliacao": 33,
+            "posicao_proposta": [
+                0.10340296772255164,
+                0.587644572177712,
+                0.1705929685368861,
+                0.9251201183767972
+            ]
+        },
+        {
+            "unidades": 320,
+            "learning_rate": 0.0004940144008352764,
+            "dropout": 0.39545774574070836,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.9586719247474358,
+            "accuracy_validacao": 0.970771001150748,
+            "valor_objetivo": 0.04132807525256421,
+            "epocas_treinadas": 15,
+            "melhor_epoca": 10,
+            "tempo_fit_segundos": 43.16725529998075,
+            "tempo_avaliacao_segundos": 43.66508219996467,
+            "parametros_topo": 417624,
+            "avaliacao": 34,
+            "posicao_proposta": [
+                0.581061139700395,
+                0.34686980453483707,
+                0.5909154914814168,
+                0.022803871029697498
+            ]
+        },
+        {
+            "unidades": 480,
+            "learning_rate": 0.000921736687521619,
+            "dropout": 0.49136761362514314,
+            "batch_size": 32,
+            "f1_macro_validacao": 0.9586495380476429,
+            "accuracy_validacao": 0.9675489067894131,
+            "valor_objetivo": 0.04135046195235714,
+            "epocas_treinadas": 12,
+            "melhor_epoca": 7,
+            "tempo_fit_segundos": 47.141184599953704,
+            "tempo_avaliacao_segundos": 47.66900039999746,
+            "parametros_topo": 626424,
+            "avaliacao": 35,
+            "posicao_proposta": [
+                0.9585592132414453,
+                0.48230343694290023,
+                0.7827352272502862,
+                0.08272999992243857
+            ]
+        },
+        {
+            "unidades": 288,
+            "learning_rate": 0.0009581069460475689,
+            "dropout": 0.5689132274874914,
+            "batch_size": 64,
+            "f1_macro_validacao": 0.962573863040704,
+            "accuracy_validacao": 0.9712313003452244,
+            "valor_objetivo": 0.037426136959295975,
+            "epocas_treinadas": 19,
+            "melhor_epoca": 14,
+            "tempo_fit_segundos": 37.69921059999615,
+            "tempo_avaliacao_segundos": 38.1048654000042,
+            "parametros_topo": 375864,
+            "avaliacao": 36,
+            "posicao_proposta": [
+                0.48665833083816035,
+                0.4907069943545209,
+                0.9378264549749828,
+                0.5717280523760754
+            ]
+        }
+    ],
+    "tempo_pesquisa_segundos": 914.003342699958
+}

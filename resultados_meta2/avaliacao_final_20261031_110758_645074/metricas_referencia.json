@@ -1,0 +1,12 @@
+{
+    "configuracao": "referencia",
+    "accuracy": 0.9597818677573279,
+    "precision_macro": 0.9346156813392862,
+    "recall_macro": 0.9322621167434783,
+    "f1_macro": 0.9323969117739143,
+    "test_loss": 0.1390656436230976,
+    "tempo_previsao_segundos": 10.757315800001379,
+    "tempo_treino_segundos": 7713.123401500001,
+    "numero_parametros": 425304,
+    "epoca_selecionada": 25
+}
